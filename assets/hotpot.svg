@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="成都火锅插画">
+  <rect width="480" height="320" fill="#F4EAD5"/>
+  <circle cx="240" cy="150" r="130" fill="#E7DCC2" opacity="0.5"/>
+  <g stroke="#C9BBA0" stroke-width="3" fill="none" opacity="0.8" stroke-linecap="round">
+    <path d="M190 70 q-14 -18 0 -34 q14 -16 0 -32"/><path d="M240 60 q-14 -18 0 -34 q14 -16 0 -30"/>
+    <path d="M290 70 q-14 -18 0 -34 q14 -16 0 -32"/>
+  </g>
+  <path d="M118 150 q0 -8 8 -8 h228 q8 0 8 8 q0 118 -114 122 q-114 -4 -130 -122Z" fill="#2B2A26"/>
+  <ellipse cx="240" cy="150" rx="122" ry="26" fill="#B23A2E"/>
+  <ellipse cx="240" cy="150" rx="112" ry="19" fill="#C8452F"/>
+  <path d="M150 150 q90 -14 180 0" fill="none" stroke="#E9C988" stroke-width="2" opacity="0.7"/>
+  <g fill="#D9533B">
+    <circle cx="180" cy="148" r="6"/><circle cx="300" cy="146" r="6"/><circle cx="240" cy="156" r="5"/>
+  </g>
+  <g fill="#4A6B5A">
+    <circle cx="205" cy="146" r="7"/><circle cx="270" cy="152" r="7"/><circle cx="225" cy="144" r="6"/>
+  </g>
+  <g stroke="#E9C988" stroke-width="8" stroke-linecap="round">
+    <path d="M150 120 l70 -40"/><path d="M330 120 l-70 -40"/>
+  </g>
+  <rect x="96" y="272" width="288" height="14" rx="7" fill="#7A4B38"/>
+  <path d="M118 286 v18 M362 286 v18" stroke="#2B2A26" stroke-width="8"/>
+</svg>
