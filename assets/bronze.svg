@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="古蜀青铜文明插画">
+  <rect width="480" height="320" fill="#2B2A26"/>
+  <circle cx="240" cy="160" r="132" fill="#3A3833"/>
+  <g fill="none" stroke="#B23A2E" stroke-width="3" opacity="0.8">
+    <circle cx="240" cy="160" r="118"/><circle cx="240" cy="160" r="104"/>
+  </g>
+  <path d="M240 60 q78 0 78 100 q0 100 -78 100 q-78 0 -78 -100 q0 -100 78 -100Z" fill="#4A6B5A" stroke="#9DB3A6" stroke-width="3"/>
+  <path d="M196 140 q44 -26 88 0 q-44 18 -88 0Z" fill="#2B2A26"/>
+  <circle cx="210" cy="140" r="8" fill="#E9C988"/><circle cx="270" cy="140" r="8" fill="#E9C988"/>
+  <path d="M214 196 q26 -18 52 0 q-26 14 -52 0Z" fill="#2B2A26"/>
+  <path d="M162 120 l-40 -30 l10 40 M318 120 l40 -30 l-10 40" fill="#4A6B5A" stroke="#9DB3A6" stroke-width="2"/>
+  <path d="M200 84 q40 -20 80 0" fill="none" stroke="#E9C988" stroke-width="4"/>
+  <g fill="#E9C988" opacity="0.7">
+    <circle cx="120" cy="240" r="4"/><circle cx="360" cy="240" r="4"/>
+    <circle cx="100" cy="90" r="3"/><circle cx="380" cy="90" r="3"/>
+  </g>
+</svg>
