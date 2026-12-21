@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 60" preserveAspectRatio="none" role="img" aria-label="竹叶装饰纹样">
+  <g fill="none" stroke="#4A6B5A" stroke-width="2.5" opacity="0.6">
+    <path d="M0 30 h180 M300 30 h180"/>
+    <path d="M240 12 l-16 18 l16 18 l16 -18 Z" fill="#4A6B5A" opacity="0.15"/>
+    <path d="M240 12 l-16 18 l16 18 l16 -18 Z"/>
+  </g>
+  <g fill="#4A6B5A" opacity="0.55">
+    <path d="M198 30 q14 -12 26 -2 q-14 12 -26 2Z"/><path d="M282 30 q-14 -12 -26 -2 q14 12 26 2Z"/>
+    <path d="M178 22 q10 -8 20 -2 q-10 8 -20 2Z"/><path d="M302 22 q-10 -8 -20 -2 q10 8 20 2Z"/>
+  </g>
+</svg>
