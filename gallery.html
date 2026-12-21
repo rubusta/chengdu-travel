@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>原创插画源文件 · 天府成都旅游文化</title>
+<style>
+  :root { --red:#B23A2E; --ink:#2B2A26; --paper:#F4EAD5; --bamboo:#4A6B5A; --bg:#FBF7EF; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; }
+  header { background:var(--red); color:#fff; padding:40px 24px; text-align:center; }
+  header h1 { margin:0 0 8px; font-family:"Songti SC","SimSun",serif; font-size:2rem; }
+  header p { margin:0; opacity:.9; }
+  .wrap { width:min(100% - 40px,1200px); margin:32px auto 60px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:24px; }
+  .card { background:#fff; border:1px solid rgba(43,42,38,.14); border-radius:10px; overflow:hidden; }
+  .preview { background:var(--paper); aspect-ratio:3/2; display:grid; place-items:center; padding:12px; }
+  .preview img { max-width:100%; max-height:100%; object-fit:contain; }
+  .info { padding:20px; }
+  .badge { display:inline-block; font-size:.72rem; color:var(--bamboo); background:rgba(74,107,90,.14); padding:3px 10px; border-radius:999px; margin-bottom:8px; }
+  .info h3 { margin:0 0 4px; font-family:"Songti SC","SimSun",serif; font-size:1.2rem; }
+  .fname { margin:0; font-size:.8rem; color:var(--red); font-family:monospace; }
+  .usage { margin:8px 0 12px; font-size:.85rem; color:#666; }
+  details { border-top:1px solid rgba(43,42,38,.12); padding-top:10px; }
+  summary { cursor:pointer; color:var(--red); font-weight:600; font-size:.9rem; }
+  pre { max-height:220px; overflow:auto; background:#2B2A26; color:#F4EAD5; padding:14px; border-radius:8px; font-size:.72rem; line-height:1.5; white-space:pre-wrap; word-break:break-all; }
+</style>
+</head>
+<body>
+<header>
+  <h1>原创插画源文件</h1>
+  <p>天府成都 · 旅游文化网站 — 共 11 张手绘 SVG 插画，全部为原创矢量源文件，可无限放大、可直接编辑</p>
+</header>
+<div class="wrap">
+  <div class="grid">
+    <article class="card">
+      <div class="preview"><img src="assets/panda.svg" alt="大熊猫与竹林"></div>
+      <div class="info">
+        <span class="badge">原创 SVG</span>
+        <h3>大熊猫与竹林</h3>
+        <p class="fname">panda.svg</p>
+        <p class="usage">使用位置：首页首屏、景点页、路线页</p>
+        <details>
+          <summary>查看 SVG 源码</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 480 320&quot; role=&quot;img&quot; aria-label=&quot;竹林中的大熊猫插画&quot;&gt;
+  &lt;defs&gt;
+    &lt;linearGradient id=&quot;pa-sky&quot; x1=&quot;0&quot; y1=&quot;0&quot; x2=&quot;0&quot; y2=&quot;1&quot;&gt;
+      &lt;stop offset=&quot;0&quot; stop-color=&quot;#DCE8DC&quot;/&gt;&lt;stop offset=&quot;1&quot; stop-color=&quot;#F4EAD5&quot;/&gt;
+    &lt;/linearGradient&gt;
+  &lt;/defs&gt;
+  &lt;rect width=&quot;480&quot; height=&quot;320&quot; fill=&quot;url(#pa-sky)&quot;/&gt;
+  &lt;circle cx=&quot;390&quot; cy=&quot;70&quot; r=&quot;42&quot; fill=&quot;#E9C988&quot; opacity=&quot;0.55&quot;/&gt;
+  &lt;g stroke=&quot;#4A6B5A&quot; stroke-width=&quot;6&quot; stroke-linecap=&quot;round&quot; opacity=&quot;0.5&quot;&gt;
+    &lt;path d=&quot;M40 320 Q55 180 38 60 M40 150 l-26 -30 M42 200 l24 -34 M38 110 l-22 -26&quot;/&gt;
+    &lt;path d=&quot;M110 320 Q120 200 108 90 M112 170 l26 -30 M110 220 l-24 -28&quot;/&gt;
+    &lt;path d=&quot;M440 320 Q448 200 436 80 M438 160 l24 -28 M438 210 l-24 -30&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g fill=&quot;#4A6B5A&quot; opacity=&quot;0.75&quot;&gt;
+    &lt;path d=&quot;M65 120 q22 -18 40 -2 q-20 16 -40 2Z&quot;/&gt;&lt;path d=&quot;M70 165 q-22 -16 -40 2 q20 14 40 -2Z&quot;/&gt;
+    &lt;path d=&quot;M400 130 q24 -16 42 0 q-22 16 -42 0Z&quot;/&gt;&lt;path d=&quot;M405 175 q-20 -16 -38 2 q20 14 38 -2Z&quot;/&gt;
+    &lt;path d=&quot;M130 110 q20 -14 36 0 q-18 14 -36 0Z&quot;/&gt;
+  &lt;/g&gt;
+  &lt;ellipse cx=&quot;240&quot; cy=&quot;300&quot; rx=&quot;150&quot; ry=&quot;20&quot; fill=&quot;#4A6B5A&quot; opacity=&quot;0.25&quot;/&gt;
+  &lt;g transform=&quot;translate(240,210)&quot;&gt;
+    &lt;ellipse cx=&quot;0&quot; cy=&quot;60&quot; rx=&quot;92&quot; ry=&quot;70&quot; fill=&quot;#F4F1E8&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;3&quot;/&gt;
+    &lt;circle cx=&quot;-64&quot; cy=&quot;-42&quot; r=&quot;26&quot; fill=&quot;#2B2A26&quot;/&gt;&lt;circle cx=&quot;64&quot; cy=&quot;-42&quot; r=&quot;26&quot; fill=&quot;#2B2A26&quot;/&gt;
+    &lt;circle cx=&quot;0&quot; cy=&quot;-30&quot; r=&quot;62&quot; fill=&quot;#F4F1E8&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;3&quot;/&gt;
+    &lt;ellipse cx=&quot;-26&quot; cy=&quot;-34&quot; rx=&quot;16&quot; ry=&quot;20&quot; fill=&quot;#2B2A26&quot; transform=&quot;rotate(-18 -26 -34)&quot;/&gt;
+    &lt;ellipse cx=&quot;26&quot; cy=&quot;-34&quot; rx=&quot;16&quot; ry=&quot;20&quot; fill=&quot;#2B2A26&quot; transform=&quot;rotate(18 26 -34)&quot;/&gt;
+    &lt;circle cx=&quot;-22&quot; cy=&quot;-36&quot; r=&quot;4&quot; fill=&quot;#F4F1E8&quot;/&gt;&lt;circle cx=&quot;22&quot; cy=&quot;-36&quot; r=&quot;4&quot; fill=&quot;#F4F1E8&quot;/&gt;
+    &lt;ellipse cx=&quot;0&quot; cy=&quot;2&quot; rx=&quot;10&quot; ry=&quot;7&quot; fill=&quot;#2B2A26&quot;/&gt;
+    &lt;path d=&quot;M0 9 v8 M0 17 q-12 10 -22 0 M0 17 q12 10 22 0&quot; fill=&quot;none&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/&gt;
+    &lt;ellipse cx=&quot;-46&quot; cy=&quot;12&quot; r=&quot;10&quot; fill=&quot;#B23A2E&quot; opacity=&quot;0.35&quot;/&gt;&lt;ellipse cx=&quot;46&quot; cy=&quot;12&quot; r=&quot;10&quot; fill=&quot;#B23A2E&quot; opacity=&quot;0.35&quot;/&gt;
+    &lt;ellipse cx=&quot;-58&quot; cy=&quot;70&quot; rx=&quot;24&quot; ry=&quot;30&quot; fill=&quot;#2B2A26&quot; transform=&quot;rotate(20 -58 70)&quot;/&gt;
+    &lt;ellipse cx=&quot;58&quot; cy=&quot;70&quot; rx=&quot;24&quot; ry=&quot;30&quot; fill=&quot;#2B2A26&quot; transform=&quot;rotate(-20 58 70)&quot;/&gt;
+    &lt;path d=&quot;M52 88 q30 -6 36 -34 q-8 -8 -16 -2&quot; fill=&quot;#4A6B5A&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;2&quot;/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+</code></pre>
+        </details>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="preview"><img src="assets/sunbird.svg" alt="太阳神鸟纹样"></div>
+      <div class="info">
+        <span class="badge">原创 SVG</span>
+        <h3>太阳神鸟纹样</h3>
+        <p class="fname">sunbird.svg</p>
+        <p class="usage">使用位置：关于页（文化标志）、文化页</p>
+        <details>
+          <summary>查看 SVG 源码</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 400 400&quot; role=&quot;img&quot; aria-label=&quot;太阳神鸟纹样插画&quot;&gt;
+  &lt;defs&gt;
+    &lt;linearGradient id=&quot;sb-bg&quot; x1=&quot;0&quot; y1=&quot;0&quot; x2=&quot;1&quot; y2=&quot;1&quot;&gt;
+      &lt;stop offset=&quot;0&quot; stop-color=&quot;#7A1F1A&quot;/&gt;&lt;stop offset=&quot;1&quot; stop-color=&quot;#B23A2E&quot;/&gt;
+    &lt;/linearGradient&gt;
+  &lt;/defs&gt;
+  &lt;rect width=&quot;400&quot; height=&quot;400&quot; rx=&quot;20&quot; fill=&quot;url(#sb-bg)&quot;/&gt;
+  &lt;g transform=&quot;translate(200,200)&quot;&gt;
+    &lt;circle r=&quot;150&quot; fill=&quot;none&quot; stroke=&quot;#F4EAD5&quot; stroke-width=&quot;3&quot; opacity=&quot;0.85&quot;/&gt;
+    &lt;circle r=&quot;138&quot; fill=&quot;none&quot; stroke=&quot;#F4EAD5&quot; stroke-width=&quot;1&quot; opacity=&quot;0.5&quot;/&gt;
+    &lt;g class=&quot;sun-rays&quot; fill=&quot;#F4EAD5&quot;&gt;
+      &lt;path d=&quot;M0 -96 L11 -58 L-11 -58 Z&quot;/&gt;
+      &lt;path d=&quot;M0 -96 L11 -58 L-11 -58 Z&quot; transform=&quot;rotate(30)&quot;/&gt;
+      &lt;path d=&quot;M0 -96 L11 -58 L-11 -58 Z&quot; transform=&quot;rotate(60)&quot;/&gt;
+      &lt;path d=&quot;M0 -96 L11 -58 L-11 -58 Z&quot; transform=&quot;rotate(90)&quot;/&gt;
+      &lt;path d=&quot;M0 -96 L11 -58 L-11 -58 Z&quot; transform=&quot;rotate(120)&quot;/&gt;
+      &lt;path d=&quot;M0 -96 L11 -58 L-11 -58 Z&quot; transform=&quot;rotate(150)&quot;/&gt;
+      &lt;path d=&quot;M0 -96 L11 -58 L-11 -58 Z&quot; transform=&quot;rotate(180)&quot;/&gt;
+      &lt;path d=&quot;M0 -96 L11 -58 L-11 -58 Z&quot; transform=&quot;rotate(210)&quot;/&gt;
+      &lt;path d=&quot;M0 -96 L11 -58 L-11 -58 Z&quot; transform=&quot;rotate(240)&quot;/&gt;
+      &lt;path d=&quot;M0 -96 L11 -58 L-11 -58 Z&quot; transform=&quot;rotate(270)&quot;/&gt;
+      &lt;path d=&quot;M0 -96 L11 -58 L-11 -58 Z&quot; transform=&quot;rotate(300)&quot;/&gt;
+      &lt;path d=&quot;M0 -96 L11 -58 L-11 -58 Z&quot; transform=&quot;rotate(330)&quot;/&gt;
+    &lt;/g&gt;
+    &lt;circle r=&quot;34&quot; fill=&quot;none&quot; stroke=&quot;#F4EAD5&quot; stroke-width=&quot;4&quot;/&gt;
+    &lt;circle r=&quot;10&quot; fill=&quot;#F4EAD5&quot;/&gt;
+    &lt;g fill=&quot;#F4EAD5&quot;&gt;
+      &lt;path d=&quot;M-118 -40 C-150 -60 -160 -30 -132 -18 C-150 -8 -140 18 -112 6 C-120 -8 -116 -26 -118 -40 Z&quot;/&gt;
+      &lt;path d=&quot;M118 -40 C150 -60 160 -30 132 -18 C150 -8 140 18 112 6 C120 -8 116 -26 118 -40 Z&quot;/&gt;
+      &lt;path d=&quot;M-118 40 C-150 60 -160 30 -132 18 C-150 8 -140 -18 -112 -6 C-120 8 -116 26 -118 40 Z&quot;/&gt;
+      &lt;path d=&quot;M118 40 C150 60 160 30 132 18 C150 8 140 -18 112 -6 C120 8 116 26 118 40 Z&quot;/&gt;
+    &lt;/g&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+</code></pre>
+        </details>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="preview"><img src="assets/wuhou.svg" alt="武侯祠红墙竹影"></div>
+      <div class="info">
+        <span class="badge">原创 SVG</span>
+        <h3>武侯祠红墙竹影</h3>
+        <p class="fname">wuhou.svg</p>
+        <p class="usage">使用位置：首页、景点页、文化页、路线页</p>
+        <details>
+          <summary>查看 SVG 源码</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 480 320&quot; role=&quot;img&quot; aria-label=&quot;武侯祠红墙竹影插画&quot;&gt;
+  &lt;defs&gt;
+    &lt;linearGradient id=&quot;wh-sky&quot; x1=&quot;0&quot; y1=&quot;0&quot; x2=&quot;0&quot; y2=&quot;1&quot;&gt;
+      &lt;stop offset=&quot;0&quot; stop-color=&quot;#EDE3CE&quot;/&gt;&lt;stop offset=&quot;1&quot; stop-color=&quot;#F7F1E3&quot;/&gt;
+    &lt;/linearGradient&gt;
+  &lt;/defs&gt;
+  &lt;rect width=&quot;480&quot; height=&quot;320&quot; fill=&quot;url(#wh-sky)&quot;/&gt;
+  &lt;rect x=&quot;0&quot; y=&quot;120&quot; width=&quot;480&quot; height=&quot;200&quot; fill=&quot;#9E2F26&quot;/&gt;
+  &lt;rect x=&quot;0&quot; y=&quot;120&quot; width=&quot;480&quot; height=&quot;10&quot; fill=&quot;#2B2A26&quot; opacity=&quot;0.8&quot;/&gt;
+  &lt;rect x=&quot;0&quot; y=&quot;112&quot; width=&quot;480&quot; height=&quot;10&quot; fill=&quot;#2B2A26&quot;/&gt;
+  &lt;g stroke=&quot;#2B2A26&quot; stroke-width=&quot;2&quot; opacity=&quot;0.35&quot;&gt;
+    &lt;path d=&quot;M0 128 v192 M60 128 v192 M120 128 v192 M180 128 v192 M240 128 v192 M300 128 v192 M360 128 v192 M420 128 v192 M480 128 v192&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g fill=&quot;#F4EAD5&quot; opacity=&quot;0.9&quot;&gt;
+    &lt;rect x=&quot;28&quot; y=&quot;150&quot; width=&quot;46&quot; height=&quot;66&quot; rx=&quot;4&quot;/&gt;&lt;rect x=&quot;406&quot; y=&quot;150&quot; width=&quot;46&quot; height=&quot;66&quot; rx=&quot;4&quot;/&gt;
+  &lt;/g&gt;
+  &lt;path d=&quot;M150 320 v-70 a90 90 0 0 1 180 0 v70Z&quot; fill=&quot;#2B2A26&quot;/&gt;
+  &lt;path d=&quot;M168 320 v-68 a72 72 0 0 1 144 0 v68Z&quot; fill=&quot;#B23A2E&quot;/&gt;
+  &lt;circle cx=&quot;240&quot; cy=&quot;238&quot; r=&quot;16&quot; fill=&quot;#E9C988&quot;/&gt;
+  &lt;g stroke=&quot;#4A6B5A&quot; stroke-width=&quot;4&quot; stroke-linecap=&quot;round&quot; opacity=&quot;0.7&quot;&gt;
+    &lt;path d=&quot;M50 320 Q62 180 46 40 M52 160 l-24 -28 M50 210 l26 -30&quot;/&gt;
+    &lt;path d=&quot;M430 320 Q442 180 426 40 M428 160 l26 -28 M428 210 l-24 -30&quot;/&gt;
+    &lt;path d=&quot;M110 320 Q118 210 106 100 M108 180 l22 -26&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g fill=&quot;#4A6B5A&quot; opacity=&quot;0.65&quot;&gt;
+    &lt;path d=&quot;M74 110 q24 -18 44 0 q-22 16 -44 0Z&quot;/&gt;&lt;path d=&quot;M78 150 q-22 -16 -42 2 q22 14 42 -2Z&quot;/&gt;
+    &lt;path d=&quot;M402 110 q24 -18 44 0 q-22 16 -44 0Z&quot;/&gt;&lt;path d=&quot;M406 150 q-22 -16 -42 2 q22 14 42 -2Z&quot;/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+</code></pre>
+        </details>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="preview"><img src="assets/dujiangyan.svg" alt="都江堰水利工程"></div>
+      <div class="info">
+        <span class="badge">原创 SVG</span>
+        <h3>都江堰水利工程</h3>
+        <p class="fname">dujiangyan.svg</p>
+        <p class="usage">使用位置：首页、景点页、路线页</p>
+        <details>
+          <summary>查看 SVG 源码</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 480 320&quot; role=&quot;img&quot; aria-label=&quot;都江堰水利工程插画&quot;&gt;
+  &lt;defs&gt;
+    &lt;linearGradient id=&quot;dj-sky&quot; x1=&quot;0&quot; y1=&quot;0&quot; x2=&quot;0&quot; y2=&quot;1&quot;&gt;
+      &lt;stop offset=&quot;0&quot; stop-color=&quot;#DCE8E4&quot;/&gt;&lt;stop offset=&quot;1&quot; stop-color=&quot;#F4EAD5&quot;/&gt;
+    &lt;/linearGradient&gt;
+    &lt;linearGradient id=&quot;dj-water&quot; x1=&quot;0&quot; y1=&quot;0&quot; x2=&quot;0&quot; y2=&quot;1&quot;&gt;
+      &lt;stop offset=&quot;0&quot; stop-color=&quot;#6E9C90&quot;/&gt;&lt;stop offset=&quot;1&quot; stop-color=&quot;#4A6B5A&quot;/&gt;
+    &lt;/linearGradient&gt;
+  &lt;/defs&gt;
+  &lt;rect width=&quot;480&quot; height=&quot;320&quot; fill=&quot;url(#dj-sky)&quot;/&gt;
+  &lt;circle cx=&quot;395&quot; cy=&quot;66&quot; r=&quot;34&quot; fill=&quot;#E9C988&quot; opacity=&quot;0.6&quot;/&gt;
+  &lt;path d=&quot;M0 150 l70 -70 l54 46 l60 -76 l86 92 l70 -60 l140 96 v142 H0Z&quot; fill=&quot;#9AAE9A&quot; opacity=&quot;0.6&quot;/&gt;
+  &lt;path d=&quot;M0 170 l60 -50 l50 40 l60 -54 l70 70 l60 -44 l60 46 l120 -30 v172 H0Z&quot; fill=&quot;#7C9984&quot;/&gt;
+  &lt;path d=&quot;M0 230 q120 -20 240 0 q120 20 240 0 v90 H0Z&quot; fill=&quot;url(#dj-water)&quot;/&gt;
+  &lt;g fill=&quot;none&quot; stroke=&quot;#F4EAD5&quot; stroke-width=&quot;2.5&quot; opacity=&quot;0.6&quot;&gt;
+    &lt;path d=&quot;M30 258 q14 -8 28 0 q14 8 28 0&quot;/&gt;&lt;path d=&quot;M150 272 q14 -8 28 0 q14 8 28 0&quot;/&gt;
+    &lt;path d=&quot;M300 256 q14 -8 28 0 q14 8 28 0&quot;/&gt;&lt;path d=&quot;M380 278 q14 -8 28 0 q14 8 28 0&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g&gt;
+    &lt;path d=&quot;M120 232 l0 -40 M360 232 l0 -40&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;6&quot;/&gt;
+    &lt;path d=&quot;M96 196 q144 -46 288 0&quot; fill=&quot;none&quot; stroke=&quot;#B23A2E&quot; stroke-width=&quot;9&quot; stroke-linecap=&quot;round&quot;/&gt;
+    &lt;path d=&quot;M96 200 q144 -46 288 0&quot; fill=&quot;none&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;2&quot; opacity=&quot;0.5&quot;/&gt;
+    &lt;g stroke=&quot;#B23A2E&quot; stroke-width=&quot;3&quot;&gt;
+      &lt;path d=&quot;M120 186 v40 M160 178 v48 M200 172 v54 M240 170 v56 M280 172 v54 M320 178 v48 M360 186 v40&quot;/&gt;
+    &lt;/g&gt;
+  &lt;/g&gt;
+  &lt;path d=&quot;M196 232 v58 q0 20 44 20 q44 0 44 -20 v-58Z&quot; fill=&quot;#F4EAD5&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;2&quot; opacity=&quot;0.9&quot;/&gt;
+  &lt;path d=&quot;M206 250 q34 -14 68 0&quot; fill=&quot;none&quot; stroke=&quot;#4A6B5A&quot; stroke-width=&quot;3&quot;/&gt;
+&lt;/svg&gt;
+</code></pre>
+        </details>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="preview"><img src="assets/kuanzhai.svg" alt="宽窄巷子院落"></div>
+      <div class="info">
+        <span class="badge">原创 SVG</span>
+        <h3>宽窄巷子院落</h3>
+        <p class="fname">kuanzhai.svg</p>
+        <p class="usage">使用位置：首页、景点页</p>
+        <details>
+          <summary>查看 SVG 源码</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 480 320&quot; role=&quot;img&quot; aria-label=&quot;宽窄巷子川西院落插画&quot;&gt;
+  &lt;defs&gt;
+    &lt;linearGradient id=&quot;kz-sky&quot; x1=&quot;0&quot; y1=&quot;0&quot; x2=&quot;0&quot; y2=&quot;1&quot;&gt;
+      &lt;stop offset=&quot;0&quot; stop-color=&quot;#E7DCC2&quot;/&gt;&lt;stop offset=&quot;1&quot; stop-color=&quot;#F7F1E3&quot;/&gt;
+    &lt;/linearGradient&gt;
+  &lt;/defs&gt;
+  &lt;rect width=&quot;480&quot; height=&quot;320&quot; fill=&quot;url(#kz-sky)&quot;/&gt;
+  &lt;rect x=&quot;0&quot; y=&quot;252&quot; width=&quot;480&quot; height=&quot;68&quot; fill=&quot;#C9BBA0&quot;/&gt;
+  &lt;g stroke=&quot;#A8977B&quot; stroke-width=&quot;2&quot; opacity=&quot;0.5&quot;&gt;
+    &lt;path d=&quot;M0 268 h480 M0 290 h480 M60 252 v68 M180 252 v68 M300 252 v68 M420 252 v68&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g&gt;
+    &lt;rect x=&quot;40&quot; y=&quot;120&quot; width=&quot;170&quot; height=&quot;134&quot; fill=&quot;#EFE5CD&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;2&quot;/&gt;
+    &lt;path d=&quot;M28 122 l97 -46 l97 46Z&quot; fill=&quot;#4A4A44&quot;/&gt;
+    &lt;path d=&quot;M36 118 l89 -40 l89 40&quot; fill=&quot;none&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;2&quot;/&gt;
+    &lt;rect x=&quot;70&quot; y=&quot;160&quot; width=&quot;46&quot; height=&quot;94&quot; fill=&quot;#7A4B38&quot;/&gt;&lt;rect x=&quot;134&quot; y=&quot;160&quot; width=&quot;52&quot; height=&quot;50&quot; fill=&quot;#9DB3A6&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;2&quot;/&gt;
+    &lt;path d=&quot;M70 160 v94 M116 160 v94 M134 185 h52 M160 160 v50&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;2&quot; opacity=&quot;0.6&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g&gt;
+    &lt;rect x=&quot;268&quot; y=&quot;140&quot; width=&quot;156&quot; height=&quot;114&quot; fill=&quot;#E7D9BC&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;2&quot;/&gt;
+    &lt;path d=&quot;M256 142 l90 -42 l90 42Z&quot; fill=&quot;#4A4A44&quot;/&gt;
+    &lt;rect x=&quot;292&quot; y=&quot;176&quot; width=&quot;44&quot; height=&quot;78&quot; fill=&quot;#7A4B38&quot;/&gt;&lt;rect x=&quot;352&quot; y=&quot;176&quot; width=&quot;50&quot; height=&quot;46&quot; fill=&quot;#9DB3A6&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;2&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g fill=&quot;#B23A2E&quot;&gt;
+    &lt;ellipse cx=&quot;150&quot; cy=&quot;122&quot; rx=&quot;11&quot; ry=&quot;14&quot;/&gt;&lt;ellipse cx=&quot;348&quot; cy=&quot;138&quot; rx=&quot;10&quot; ry=&quot;13&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g stroke=&quot;#E9C988&quot; stroke-width=&quot;2&quot;&gt;&lt;path d=&quot;M150 136 v10 M348 151 v8&quot;/&gt;&lt;/g&gt;
+  &lt;g fill=&quot;#4A6B5A&quot;&gt;
+    &lt;path d=&quot;M232 120 q16 -22 32 0 q-16 -6 -32 0Z&quot;/&gt;
+    &lt;rect x=&quot;244&quot; y=&quot;118&quot; width=&quot;6&quot; height=&quot;134&quot; fill=&quot;#4A6B5A&quot; opacity=&quot;0.7&quot;/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+</code></pre>
+        </details>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="preview"><img src="assets/hotpot.svg" alt="成都火锅"></div>
+      <div class="info">
+        <span class="badge">原创 SVG</span>
+        <h3>成都火锅</h3>
+        <p class="fname">hotpot.svg</p>
+        <p class="usage">使用位置：首页、美食页</p>
+        <details>
+          <summary>查看 SVG 源码</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 480 320&quot; role=&quot;img&quot; aria-label=&quot;成都火锅插画&quot;&gt;
+  &lt;rect width=&quot;480&quot; height=&quot;320&quot; fill=&quot;#F4EAD5&quot;/&gt;
+  &lt;circle cx=&quot;240&quot; cy=&quot;150&quot; r=&quot;130&quot; fill=&quot;#E7DCC2&quot; opacity=&quot;0.5&quot;/&gt;
+  &lt;g stroke=&quot;#C9BBA0&quot; stroke-width=&quot;3&quot; fill=&quot;none&quot; opacity=&quot;0.8&quot; stroke-linecap=&quot;round&quot;&gt;
+    &lt;path d=&quot;M190 70 q-14 -18 0 -34 q14 -16 0 -32&quot;/&gt;&lt;path d=&quot;M240 60 q-14 -18 0 -34 q14 -16 0 -30&quot;/&gt;
+    &lt;path d=&quot;M290 70 q-14 -18 0 -34 q14 -16 0 -32&quot;/&gt;
+  &lt;/g&gt;
+  &lt;path d=&quot;M118 150 q0 -8 8 -8 h228 q8 0 8 8 q0 118 -114 122 q-114 -4 -130 -122Z&quot; fill=&quot;#2B2A26&quot;/&gt;
+  &lt;ellipse cx=&quot;240&quot; cy=&quot;150&quot; rx=&quot;122&quot; ry=&quot;26&quot; fill=&quot;#B23A2E&quot;/&gt;
+  &lt;ellipse cx=&quot;240&quot; cy=&quot;150&quot; rx=&quot;112&quot; ry=&quot;19&quot; fill=&quot;#C8452F&quot;/&gt;
+  &lt;path d=&quot;M150 150 q90 -14 180 0&quot; fill=&quot;none&quot; stroke=&quot;#E9C988&quot; stroke-width=&quot;2&quot; opacity=&quot;0.7&quot;/&gt;
+  &lt;g fill=&quot;#D9533B&quot;&gt;
+    &lt;circle cx=&quot;180&quot; cy=&quot;148&quot; r=&quot;6&quot;/&gt;&lt;circle cx=&quot;300&quot; cy=&quot;146&quot; r=&quot;6&quot;/&gt;&lt;circle cx=&quot;240&quot; cy=&quot;156&quot; r=&quot;5&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g fill=&quot;#4A6B5A&quot;&gt;
+    &lt;circle cx=&quot;205&quot; cy=&quot;146&quot; r=&quot;7&quot;/&gt;&lt;circle cx=&quot;270&quot; cy=&quot;152&quot; r=&quot;7&quot;/&gt;&lt;circle cx=&quot;225&quot; cy=&quot;144&quot; r=&quot;6&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g stroke=&quot;#E9C988&quot; stroke-width=&quot;8&quot; stroke-linecap=&quot;round&quot;&gt;
+    &lt;path d=&quot;M150 120 l70 -40&quot;/&gt;&lt;path d=&quot;M330 120 l-70 -40&quot;/&gt;
+  &lt;/g&gt;
+  &lt;rect x=&quot;96&quot; y=&quot;272&quot; width=&quot;288&quot; height=&quot;14&quot; rx=&quot;7&quot; fill=&quot;#7A4B38&quot;/&gt;
+  &lt;path d=&quot;M118 286 v18 M362 286 v18&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;8&quot;/&gt;
+&lt;/svg&gt;
+</code></pre>
+        </details>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="preview"><img src="assets/opera.svg" alt="川剧变脸脸谱"></div>
+      <div class="info">
+        <span class="badge">原创 SVG</span>
+        <h3>川剧变脸脸谱</h3>
+        <p class="fname">opera.svg</p>
+        <p class="usage">使用位置：首页、文化页</p>
+        <details>
+          <summary>查看 SVG 源码</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 480 320&quot; role=&quot;img&quot; aria-label=&quot;川剧变脸脸谱插画&quot;&gt;
+  &lt;rect width=&quot;480&quot; height=&quot;320&quot; fill=&quot;#F4EAD5&quot;/&gt;
+  &lt;circle cx=&quot;240&quot; cy=&quot;160&quot; r=&quot;140&quot; fill=&quot;#EDE3CE&quot;/&gt;
+  &lt;path d=&quot;M240 26 q96 0 96 120 q0 130 -96 152 q-96 -22 -96 -152 q0 -120 96 -120Z&quot; fill=&quot;#F7F1E3&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;4&quot;/&gt;
+  &lt;path d=&quot;M240 26 q-96 0 -96 120 q0 130 96 152&quot; fill=&quot;none&quot; stroke=&quot;#B23A2E&quot; stroke-width=&quot;6&quot;/&gt;
+  &lt;path d=&quot;M240 26 q96 0 96 120 q0 130 -96 152&quot; fill=&quot;none&quot; stroke=&quot;#B23A2E&quot; stroke-width=&quot;6&quot;/&gt;
+  &lt;path d=&quot;M150 150 q40 -30 78 -6 q-38 16 -78 6Z&quot; fill=&quot;#B23A2E&quot;/&gt;
+  &lt;path d=&quot;M330 150 q-40 -30 -78 -6 q38 16 78 6Z&quot; fill=&quot;#B23A2E&quot;/&gt;
+  &lt;path d=&quot;M158 148 q36 -22 66 -6&quot; fill=&quot;none&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;5&quot;/&gt;
+  &lt;path d=&quot;M322 148 q-36 -22 -66 -6&quot; fill=&quot;none&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;5&quot;/&gt;
+  &lt;circle cx=&quot;188&quot; cy=&quot;146&quot; r=&quot;10&quot; fill=&quot;#2B2A26&quot;/&gt;&lt;circle cx=&quot;292&quot; cy=&quot;146&quot; r=&quot;10&quot; fill=&quot;#2B2A26&quot;/&gt;
+  &lt;path d=&quot;M212 210 q28 -22 56 0 q-28 20 -56 0Z&quot; fill=&quot;#B23A2E&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;3&quot;/&gt;
+  &lt;path d=&quot;M228 232 q12 8 24 0&quot; fill=&quot;none&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;3&quot;/&gt;
+  &lt;path d=&quot;M240 26 q-20 -18 0 -34 q20 16 0 34&quot; fill=&quot;#B23A2E&quot;/&gt;
+  &lt;path d=&quot;M186 250 q54 34 108 0&quot; fill=&quot;none&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;4&quot;/&gt;
+  &lt;path d=&quot;M120 96 q-30 -40 -6 -70 M360 96 q30 -40 6 -70&quot; fill=&quot;none&quot; stroke=&quot;#4A6B5A&quot; stroke-width=&quot;6&quot; stroke-linecap=&quot;round&quot;/&gt;
+&lt;/svg&gt;
+</code></pre>
+        </details>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="preview"><img src="assets/tea.svg" alt="盖碗茶"></div>
+      <div class="info">
+        <span class="badge">原创 SVG</span>
+        <h3>盖碗茶</h3>
+        <p class="fname">tea.svg</p>
+        <p class="usage">使用位置：首页、文化页、美食页</p>
+        <details>
+          <summary>查看 SVG 源码</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 480 320&quot; role=&quot;img&quot; aria-label=&quot;成都盖碗茶插画&quot;&gt;
+  &lt;rect width=&quot;480&quot; height=&quot;320&quot; fill=&quot;#F4EAD5&quot;/&gt;
+  &lt;circle cx=&quot;240&quot; cy=&quot;160&quot; r=&quot;140&quot; fill=&quot;#EDE3CE&quot;/&gt;
+  &lt;g stroke=&quot;#C9BBA0&quot; stroke-width=&quot;3&quot; fill=&quot;none&quot; opacity=&quot;0.7&quot; stroke-linecap=&quot;round&quot;&gt;
+    &lt;path d=&quot;M205 80 q-16 -20 0 -38 q16 -18 0 -36&quot;/&gt;&lt;path d=&quot;M240 70 q-16 -20 0 -38 q16 -18 0 -34&quot;/&gt;
+    &lt;path d=&quot;M275 80 q-16 -20 0 -38 q16 -18 0 -36&quot;/&gt;
+  &lt;/g&gt;
+  &lt;ellipse cx=&quot;240&quot; cy=&quot;128&quot; rx=&quot;108&quot; ry=&quot;24&quot; fill=&quot;#F7F1E3&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;3&quot;/&gt;
+  &lt;path d=&quot;M140 128 q0 92 100 100 q100 -8 100 -100Z&quot; fill=&quot;#F7F1E3&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;3&quot;/&gt;
+  &lt;path d=&quot;M150 150 q90 -12 180 0&quot; fill=&quot;none&quot; stroke=&quot;#B23A2E&quot; stroke-width=&quot;5&quot;/&gt;
+  &lt;path d=&quot;M158 196 q82 -12 164 0&quot; fill=&quot;none&quot; stroke=&quot;#4A6B5A&quot; stroke-width=&quot;4&quot;/&gt;
+  &lt;path d=&quot;M150 128 q90 26 180 0 q-90 16 -180 0Z&quot; fill=&quot;#9DB3A6&quot;/&gt;
+  &lt;path d=&quot;M240 110 q-22 -30 0 -56 q22 26 0 56Z&quot; fill=&quot;#F7F1E3&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;3&quot;/&gt;
+  &lt;ellipse cx=&quot;240&quot; cy=&quot;228&quot; rx=&quot;92&quot; ry=&quot;16&quot; fill=&quot;#EDE3CE&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;3&quot;/&gt;
+  &lt;path d=&quot;M148 228 q0 20 92 24 q92 -4 92 -24&quot; fill=&quot;#C9BBA0&quot; stroke=&quot;#2B2A26&quot; stroke-width=&quot;3&quot;/&gt;
+&lt;/svg&gt;
+</code></pre>
+        </details>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="preview"><img src="assets/bronze.svg" alt="古蜀青铜面具"></div>
+      <div class="info">
+        <span class="badge">原创 SVG</span>
+        <h3>古蜀青铜面具</h3>
+        <p class="fname">bronze.svg</p>
+        <p class="usage">使用位置：文化页（古蜀文明）</p>
+        <details>
+          <summary>查看 SVG 源码</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 480 320&quot; role=&quot;img&quot; aria-label=&quot;古蜀青铜文明插画&quot;&gt;
+  &lt;rect width=&quot;480&quot; height=&quot;320&quot; fill=&quot;#2B2A26&quot;/&gt;
+  &lt;circle cx=&quot;240&quot; cy=&quot;160&quot; r=&quot;132&quot; fill=&quot;#3A3833&quot;/&gt;
+  &lt;g fill=&quot;none&quot; stroke=&quot;#B23A2E&quot; stroke-width=&quot;3&quot; opacity=&quot;0.8&quot;&gt;
+    &lt;circle cx=&quot;240&quot; cy=&quot;160&quot; r=&quot;118&quot;/&gt;&lt;circle cx=&quot;240&quot; cy=&quot;160&quot; r=&quot;104&quot;/&gt;
+  &lt;/g&gt;
+  &lt;path d=&quot;M240 60 q78 0 78 100 q0 100 -78 100 q-78 0 -78 -100 q0 -100 78 -100Z&quot; fill=&quot;#4A6B5A&quot; stroke=&quot;#9DB3A6&quot; stroke-width=&quot;3&quot;/&gt;
+  &lt;path d=&quot;M196 140 q44 -26 88 0 q-44 18 -88 0Z&quot; fill=&quot;#2B2A26&quot;/&gt;
+  &lt;circle cx=&quot;210&quot; cy=&quot;140&quot; r=&quot;8&quot; fill=&quot;#E9C988&quot;/&gt;&lt;circle cx=&quot;270&quot; cy=&quot;140&quot; r=&quot;8&quot; fill=&quot;#E9C988&quot;/&gt;
+  &lt;path d=&quot;M214 196 q26 -18 52 0 q-26 14 -52 0Z&quot; fill=&quot;#2B2A26&quot;/&gt;
+  &lt;path d=&quot;M162 120 l-40 -30 l10 40 M318 120 l40 -30 l-10 40&quot; fill=&quot;#4A6B5A&quot; stroke=&quot;#9DB3A6&quot; stroke-width=&quot;2&quot;/&gt;
+  &lt;path d=&quot;M200 84 q40 -20 80 0&quot; fill=&quot;none&quot; stroke=&quot;#E9C988&quot; stroke-width=&quot;4&quot;/&gt;
+  &lt;g fill=&quot;#E9C988&quot; opacity=&quot;0.7&quot;&gt;
+    &lt;circle cx=&quot;120&quot; cy=&quot;240&quot; r=&quot;4&quot;/&gt;&lt;circle cx=&quot;360&quot; cy=&quot;240&quot; r=&quot;4&quot;/&gt;
+    &lt;circle cx=&quot;100&quot; cy=&quot;90&quot; r=&quot;3&quot;/&gt;&lt;circle cx=&quot;380&quot; cy=&quot;90&quot; r=&quot;3&quot;/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+</code></pre>
+        </details>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="preview"><img src="assets/logo.svg" alt="站点标志印章"></div>
+      <div class="info">
+        <span class="badge">原创 SVG</span>
+        <h3>站点标志印章</h3>
+        <p class="fname">logo.svg</p>
+        <p class="usage">使用位置：全站页头、浏览器标签图标</p>
+        <details>
+          <summary>查看 SVG 源码</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 80 80&quot; role=&quot;img&quot; aria-label=&quot;成都旅游文化标志&quot;&gt;
+  &lt;rect x=&quot;2&quot; y=&quot;2&quot; width=&quot;76&quot; height=&quot;76&quot; rx=&quot;10&quot; fill=&quot;#B23A2E&quot;/&gt;
+  &lt;rect x=&quot;7&quot; y=&quot;7&quot; width=&quot;66&quot; height=&quot;66&quot; rx=&quot;7&quot; fill=&quot;none&quot; stroke=&quot;#F4EAD5&quot; stroke-width=&quot;1.5&quot; opacity=&quot;0.7&quot;/&gt;
+  &lt;g fill=&quot;none&quot; stroke=&quot;#F4EAD5&quot; stroke-width=&quot;2.4&quot; stroke-linecap=&quot;round&quot;&gt;
+    &lt;circle cx=&quot;40&quot; cy=&quot;40&quot; r=&quot;7&quot;/&gt;
+    &lt;path d=&quot;M40 22v8M40 50v8M22 40h8M50 40h8M27 27l6 6M47 47l6 6M53 27l-6 6M33 47l-6 6&quot;/&gt;
+  &lt;/g&gt;
+  &lt;path d=&quot;M40 30c-6-6-14-8-22-6 5 4 9 8 12 13M40 30c6-6 14-8 22-6-5 4-9 8-12 13&quot; fill=&quot;none&quot; stroke=&quot;#F4EAD5&quot; stroke-width=&quot;2.2&quot; stroke-linecap=&quot;round&quot;/&gt;
+&lt;/svg&gt;
+</code></pre>
+        </details>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="preview"><img src="assets/pattern.svg" alt="竹叶装饰纹样"></div>
+      <div class="info">
+        <span class="badge">原创 SVG</span>
+        <h3>竹叶装饰纹样</h3>
+        <p class="fname">pattern.svg</p>
+        <p class="usage">使用位置：通用装饰分割线</p>
+        <details>
+          <summary>查看 SVG 源码</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 480 60&quot; preserveAspectRatio=&quot;none&quot; role=&quot;img&quot; aria-label=&quot;竹叶装饰纹样&quot;&gt;
+  &lt;g fill=&quot;none&quot; stroke=&quot;#4A6B5A&quot; stroke-width=&quot;2.5&quot; opacity=&quot;0.6&quot;&gt;
+    &lt;path d=&quot;M0 30 h180 M300 30 h180&quot;/&gt;
+    &lt;path d=&quot;M240 12 l-16 18 l16 18 l16 -18 Z&quot; fill=&quot;#4A6B5A&quot; opacity=&quot;0.15&quot;/&gt;
+    &lt;path d=&quot;M240 12 l-16 18 l16 18 l16 -18 Z&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g fill=&quot;#4A6B5A&quot; opacity=&quot;0.55&quot;&gt;
+    &lt;path d=&quot;M198 30 q14 -12 26 -2 q-14 12 -26 2Z&quot;/&gt;&lt;path d=&quot;M282 30 q-14 -12 -26 -2 q14 12 26 2Z&quot;/&gt;
+    &lt;path d=&quot;M178 22 q10 -8 20 -2 q-10 8 -20 2Z&quot;/&gt;&lt;path d=&quot;M302 22 q-10 -8 -20 -2 q10 8 20 2Z&quot;/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+</code></pre>
+        </details>
+      </div>
+    </article>
+  </div>
+</div>
+</body>
+</html>
