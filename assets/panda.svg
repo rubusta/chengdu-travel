@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="竹林中的大熊猫插画">
+  <defs>
+    <linearGradient id="pa-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DCE8DC"/><stop offset="1" stop-color="#F4EAD5"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="320" fill="url(#pa-sky)"/>
+  <circle cx="390" cy="70" r="42" fill="#E9C988" opacity="0.55"/>
+  <g stroke="#4A6B5A" stroke-width="6" stroke-linecap="round" opacity="0.5">
+    <path d="M40 320 Q55 180 38 60 M40 150 l-26 -30 M42 200 l24 -34 M38 110 l-22 -26"/>
+    <path d="M110 320 Q120 200 108 90 M112 170 l26 -30 M110 220 l-24 -28"/>
+    <path d="M440 320 Q448 200 436 80 M438 160 l24 -28 M438 210 l-24 -30"/>
+  </g>
+  <g fill="#4A6B5A" opacity="0.75">
+    <path d="M65 120 q22 -18 40 -2 q-20 16 -40 2Z"/><path d="M70 165 q-22 -16 -40 2 q20 14 40 -2Z"/>
+    <path d="M400 130 q24 -16 42 0 q-22 16 -42 0Z"/><path d="M405 175 q-20 -16 -38 2 q20 14 38 -2Z"/>
+    <path d="M130 110 q20 -14 36 0 q-18 14 -36 0Z"/>
+  </g>
+  <ellipse cx="240" cy="300" rx="150" ry="20" fill="#4A6B5A" opacity="0.25"/>
+  <g transform="translate(240,210)">
+    <ellipse cx="0" cy="60" rx="92" ry="70" fill="#F4F1E8" stroke="#2B2A26" stroke-width="3"/>
+    <circle cx="-64" cy="-42" r="26" fill="#2B2A26"/><circle cx="64" cy="-42" r="26" fill="#2B2A26"/>
+    <circle cx="0" cy="-30" r="62" fill="#F4F1E8" stroke="#2B2A26" stroke-width="3"/>
+    <ellipse cx="-26" cy="-34" rx="16" ry="20" fill="#2B2A26" transform="rotate(-18 -26 -34)"/>
+    <ellipse cx="26" cy="-34" rx="16" ry="20" fill="#2B2A26" transform="rotate(18 26 -34)"/>
+    <circle cx="-22" cy="-36" r="4" fill="#F4F1E8"/><circle cx="22" cy="-36" r="4" fill="#F4F1E8"/>
+    <ellipse cx="0" cy="2" rx="10" ry="7" fill="#2B2A26"/>
+    <path d="M0 9 v8 M0 17 q-12 10 -22 0 M0 17 q12 10 22 0" fill="none" stroke="#2B2A26" stroke-width="2.5" stroke-linecap="round"/>
+    <ellipse cx="-46" cy="12" r="10" fill="#B23A2E" opacity="0.35"/><ellipse cx="46" cy="12" r="10" fill="#B23A2E" opacity="0.35"/>
+    <ellipse cx="-58" cy="70" rx="24" ry="30" fill="#2B2A26" transform="rotate(20 -58 70)"/>
+    <ellipse cx="58" cy="70" rx="24" ry="30" fill="#2B2A26" transform="rotate(-20 58 70)"/>
+    <path d="M52 88 q30 -6 36 -34 q-8 -8 -16 -2" fill="#4A6B5A" stroke="#2B2A26" stroke-width="2"/>
+  </g>
+</svg>
