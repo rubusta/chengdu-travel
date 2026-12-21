@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="都江堰水利工程插画">
+  <defs>
+    <linearGradient id="dj-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DCE8E4"/><stop offset="1" stop-color="#F4EAD5"/>
+    </linearGradient>
+    <linearGradient id="dj-water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6E9C90"/><stop offset="1" stop-color="#4A6B5A"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="320" fill="url(#dj-sky)"/>
+  <circle cx="395" cy="66" r="34" fill="#E9C988" opacity="0.6"/>
+  <path d="M0 150 l70 -70 l54 46 l60 -76 l86 92 l70 -60 l140 96 v142 H0Z" fill="#9AAE9A" opacity="0.6"/>
+  <path d="M0 170 l60 -50 l50 40 l60 -54 l70 70 l60 -44 l60 46 l120 -30 v172 H0Z" fill="#7C9984"/>
+  <path d="M0 230 q120 -20 240 0 q120 20 240 0 v90 H0Z" fill="url(#dj-water)"/>
+  <g fill="none" stroke="#F4EAD5" stroke-width="2.5" opacity="0.6">
+    <path d="M30 258 q14 -8 28 0 q14 8 28 0"/><path d="M150 272 q14 -8 28 0 q14 8 28 0"/>
+    <path d="M300 256 q14 -8 28 0 q14 8 28 0"/><path d="M380 278 q14 -8 28 0 q14 8 28 0"/>
+  </g>
+  <g>
+    <path d="M120 232 l0 -40 M360 232 l0 -40" stroke="#2B2A26" stroke-width="6"/>
+    <path d="M96 196 q144 -46 288 0" fill="none" stroke="#B23A2E" stroke-width="9" stroke-linecap="round"/>
+    <path d="M96 200 q144 -46 288 0" fill="none" stroke="#2B2A26" stroke-width="2" opacity="0.5"/>
+    <g stroke="#B23A2E" stroke-width="3">
+      <path d="M120 186 v40 M160 178 v48 M200 172 v54 M240 170 v56 M280 172 v54 M320 178 v48 M360 186 v40"/>
+    </g>
+  </g>
+  <path d="M196 232 v58 q0 20 44 20 q44 0 44 -20 v-58Z" fill="#F4EAD5" stroke="#2B2A26" stroke-width="2" opacity="0.9"/>
+  <path d="M206 250 q34 -14 68 0" fill="none" stroke="#4A6B5A" stroke-width="3"/>
+</svg>
