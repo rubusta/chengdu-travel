@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="天府成都旅游文化网站，带你走进武侯祠、大熊猫繁育研究基地、都江堰与宽窄巷子，读懂三国文化、古蜀文明、川剧非遗与成都慢生活。">
+  <meta name="keywords" content="成都旅游,成都文化,武侯祠,大熊猫,都江堰,宽窄巷子,川剧,成都美食">
+  <meta name="theme-color" content="#B23A2E">
+  <title>天府成都 · 旅游文化</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<body>
+
+  <!-- 页头导航 -->
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="返回首页">
+        <img src="assets/logo.svg" alt="站点标志">
+        <span>天府成都<small>CHENGDU CULTURE</small></span>
+      </a>
+      <nav id="navLinks" class="nav-links" aria-label="主导航">
+        <a class="active" href="index.html">首页</a>
+        <a href="spots.html">景点</a>
+        <a href="culture.html">文化</a>
+        <a href="food.html">美食</a>
+        <a href="routes.html">路线</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="切换深色模式" title="切换深色模式"></button>
+        <button id="menuToggle" class="icon-btn menu-toggle" type="button" aria-label="展开菜单" aria-expanded="false">
+          <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 首屏 -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">天府之国 · 山水成都</span>
+          <h1>一座来了就<br>不想走的城市</h1>
+          <p class="lead">三千年城址未迁，天府之水滋养出成都从容的底色。这里有大熊猫的憨态、三国英雄的忠义、川剧变脸的惊艳，也有盖碗茶里慢下来的时光。跟随我们的脚步，读懂这座城市的山水与人文。</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="spots.html">探索成都景点</a>
+            <a class="btn btn--ghost" href="culture.html">了解成都文化</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="assets/panda.svg" alt="竹林中与国宝大熊猫不期而遇" width="480" height="320">
+          <div class="seal">天府<br>成都</div>
+        </div>
+      </div>
+      <span class="scroll-hint">向下滚动 · 发现成都</span>
+    </section>
+
+    <!-- 数据条 -->
+    <section class="section section--tint">
+      <div class="wrap stats">
+        <div class="stat reveal"><div class="stat__num">2300+</div><div class="stat__label">年建城历史，城址未迁</div></div>
+        <div class="stat reveal"><div class="stat__num">10</div><div class="stat__label">处精选代表性景点</div></div>
+        <div class="stat reveal"><div class="stat__num">4</div><div class="stat__label">大文化主题串联古今</div></div>
+        <div class="stat reveal"><div class="stat__num">6</div><div class="stat__label">款地道川味美食风物</div></div>
+      </div>
+    </section>
+
+    <!-- 必游景点 -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Must-see Spots</span>
+          <h2>必游景点速览</h2>
+          <p>从历史人文到自然生态，四处代表性景点带你初识成都的多面气质。</p>
+        </div>
+        <div class="grid grid--4">
+          <a class="card reveal" href="spots.html#wuhou">
+            <div class="card__media"><img src="assets/wuhou.svg" alt="武侯祠红墙竹影" loading="lazy" width="480" height="320"></div>
+            <div class="card__body">
+              <span class="tag">历史人文</span>
+              <h3>武侯祠博物馆</h3>
+              <p>全国唯一的君臣合祀祠庙，纪念诸葛亮与刘备，是感受三国忠义文化的圣地。</p>
+              <div class="card__foot"><span>门票 <b>¥50</b></span><span>开放 <b>08:00–18:00</b></span></div>
+            </div>
+          </a>
+          <a class="card reveal" href="spots.html#kuanzhai">
+            <div class="card__media"><img src="assets/kuanzhai.svg" alt="宽窄巷子川西院落" loading="lazy" width="480" height="320"></div>
+            <div class="card__body">
+              <span class="tag">历史人文</span>
+              <h3>宽窄巷子</h3>
+              <p>由宽巷子、窄巷子、井巷子组成的清代古街，川西民居院落与市井生活交织。</p>
+              <div class="card__foot"><span>门票 <b>免费</b></span><span>开放 <b>全天</b></span></div>
+            </div>
+          </a>
+          <a class="card reveal" href="spots.html#panda">
+            <div class="card__media"><img src="assets/panda.svg" alt="大熊猫繁育研究基地" loading="lazy" width="480" height="320"></div>
+            <div class="card__body">
+              <span class="tag">自然生态</span>
+              <h3>大熊猫繁育研究基地</h3>
+              <p>国宝大熊猫的理想家园，可近距离观看熊猫进食、爬树与嬉戏的憨态。</p>
+              <div class="card__foot"><span>门票 <b>¥55</b></span><span>开放 <b>07:30–18:00</b></span></div>
+            </div>
+          </a>
+          <a class="card reveal" href="spots.html#dujiangyan">
+            <div class="card__media"><img src="assets/dujiangyan.svg" alt="都江堰水利工程" loading="lazy" width="480" height="320"></div>
+            <div class="card__body">
+              <span class="tag">自然生态</span>
+              <h3>都江堰</h3>
+              <p>建成两千二百余年仍在发挥作用的水利奇迹，世界文化遗产，滋养天府之国。</p>
+              <div class="card__foot"><span>门票 <b>¥80</b></span><span>开放 <b>08:00–18:00</b></span></div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 文化脉络 -->
+    <section class="section section--tint">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Culture</span>
+          <h2>读懂成都的文化脉络</h2>
+          <p>四条线索，串起成都从古蜀文明到市井烟火的千年故事。</p>
+        </div>
+        <div class="grid grid--4">
+          <a class="card reveal" href="culture.html#sanguo">
+            <div class="card__media"><img src="assets/wuhou.svg" alt="三国文化" loading="lazy" width="480" height="320"></div>
+            <div class="card__body"><span class="tag">三国文化</span><h3>金戈铁马，忠义流芳</h3><p>以武侯祠为核心，刘备、诸葛亮等人的故事在此留下深深印记。</p><span class="link-more">了解文化 →</span></div>
+          </a>
+          <a class="card reveal" href="culture.html#shugu">
+            <div class="card__media"><img src="assets/bronze.svg" alt="古蜀文明" loading="lazy" width="480" height="320"></div>
+            <div class="card__body"><span class="tag">古蜀文明</span><h3>三千年前的太阳神鸟</h3><p>从三星堆到金沙遗址，成都平原孕育出辉煌灿烂的古蜀文明。</p><span class="link-more">了解文化 →</span></div>
+          </a>
+          <a class="card reveal" href="culture.html#chuanju">
+            <div class="card__media"><img src="assets/opera.svg" alt="川剧非遗" loading="lazy" width="480" height="320"></div>
+            <div class="card__body"><span class="tag">川剧非遗</span><h3>变脸吐火，梨园绝唱</h3><p>2006 年列入国家级非物质文化遗产名录，高腔帮腔、变脸吐火。</p><span class="link-more">了解文化 →</span></div>
+          </a>
+          <a class="card reveal" href="culture.html#life">
+            <div class="card__media"><img src="assets/tea.svg" alt="成都生活" loading="lazy" width="480" height="320"></div>
+            <div class="card__body"><span class="tag">成都生活</span><h3>盖碗茶香，慢享时光</h3><p>竹椅矮桌、盖碗清茶，摆龙门阵，构成悠闲松弛的城市气质。</p><span class="link-more">了解文化 →</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 美食速览 -->
+    <section class="section">
+      <div class="wrap feature-row">
+        <div class="feature-row__media reveal"><img src="assets/hotpot.svg" alt="热气腾腾的成都牛油火锅" loading="lazy" width="480" height="320"></div>
+        <div class="feature-row__body reveal">
+          <span class="eyebrow">Chengdu Food</span>
+          <h3>地道成都味道</h3>
+          <p>成都人被称作"好吃嘴"，一座城市对吃的热爱，写进了每一条街巷。牛油火锅麻辣醇厚，串串香市井烟火，担担面咸香麻辣，甜水面回甜爽口。从街头小摊到百年老店，滋味里藏着成都人的生活哲学。</p>
+          <a class="btn btn--primary" href="food.html">品味成都美食</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 路线预览 -->
+    <section class="section section--tint">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Travel Routes</span>
+          <h2>跟着路线逛成都</h2>
+          <p>从经典一日游到文化深度慢游，三条参考路线覆盖市区景点、熊猫山水与文博人文。</p>
+        </div>
+        <div style="text-align:center"><a class="btn btn--primary" href="routes.html">查看游玩路线</a></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 回到顶部 -->
+  <button id="toTop" class="to-top" type="button" aria-label="回到顶部" title="回到顶部">
+    <svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <h3>天府成都 · 旅游文化</h3>
+        <p>以网页为卷，以文化为墨，展现一座城市的山水与人文。本站为个人毕业设计作品，所有插画均为原创绘制。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <p><a href="spots.html">景点速览</a><br><a href="culture.html">文化脉络</a><br><a href="food.html">地道美食</a><br><a href="routes.html">游玩路线</a></p>
+      </div>
+      <div>
+        <h3>浏览支持</h3>
+        <p>兼容 Chrome / Edge / Firefox<br>支持手机、平板与电脑浏览<br>建议开启深色模式夜间阅读</p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">© <span id="year">2026</span> 天府成都 · 旅游文化网站　保留所有权利</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
