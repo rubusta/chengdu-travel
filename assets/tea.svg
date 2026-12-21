@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="成都盖碗茶插画">
+  <rect width="480" height="320" fill="#F4EAD5"/>
+  <circle cx="240" cy="160" r="140" fill="#EDE3CE"/>
+  <g stroke="#C9BBA0" stroke-width="3" fill="none" opacity="0.7" stroke-linecap="round">
+    <path d="M205 80 q-16 -20 0 -38 q16 -18 0 -36"/><path d="M240 70 q-16 -20 0 -38 q16 -18 0 -34"/>
+    <path d="M275 80 q-16 -20 0 -38 q16 -18 0 -36"/>
+  </g>
+  <ellipse cx="240" cy="128" rx="108" ry="24" fill="#F7F1E3" stroke="#2B2A26" stroke-width="3"/>
+  <path d="M140 128 q0 92 100 100 q100 -8 100 -100Z" fill="#F7F1E3" stroke="#2B2A26" stroke-width="3"/>
+  <path d="M150 150 q90 -12 180 0" fill="none" stroke="#B23A2E" stroke-width="5"/>
+  <path d="M158 196 q82 -12 164 0" fill="none" stroke="#4A6B5A" stroke-width="4"/>
+  <path d="M150 128 q90 26 180 0 q-90 16 -180 0Z" fill="#9DB3A6"/>
+  <path d="M240 110 q-22 -30 0 -56 q22 26 0 56Z" fill="#F7F1E3" stroke="#2B2A26" stroke-width="3"/>
+  <ellipse cx="240" cy="228" rx="92" ry="16" fill="#EDE3CE" stroke="#2B2A26" stroke-width="3"/>
+  <path d="M148 228 q0 20 92 24 q92 -4 92 -24" fill="#C9BBA0" stroke="#2B2A26" stroke-width="3"/>
+</svg>
